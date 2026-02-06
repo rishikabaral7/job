@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700;900&display=swap');
+
+
+:root {
+    --color-primary: #262626;
+    --color-secondary: #525252;
+    --color-para: #4a5565;
+    --color-bg: #F5F5F5;
+    --color-hero: #F7F7F7;
+    --color-accent: #00296B;
+    --color-light: #E5E5E5;
+    --color-light-hover: #D4D4D4;
+    --color-btn-bg: #4a5565;
+
+    --font-roboto-slab: 'Roboto Slab', serif;
+
+    --color-primary-type: 'primary';
+    --color-secondary-type: 'secondary';
+    --color-para-type: 'para';
+    --color-bg-type: 'bg';
+    --color-hero-type: 'hero';
+    --color-accent-type: 'accent';
+    --color-light-type: 'light';
+    --color-light-hover-type: 'light-hover';
+    --color-btn-bg-type: 'btn-bg';
+}
